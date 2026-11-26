@@ -1,7 +1,26 @@
-## 🌐 Socials:
+# Hi, I'm Bahir 👋
+
+Full-stack and mobile developer in Dushanbe, Tajikistan. I build complete products end to end:
+Expo / React Native apps with native Kotlin modules, TypeScript APIs on Cloudflare Workers and Node,
+Python / FastAPI services, Go and PostgreSQL. NASA Space Apps Global Nominee (2024), Django Girls
+mentor, and open to remote work in any time zone.
+
+## Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [Future Flow](https://github.com/BahirYasrebSeemab/futureflow) | AI coach that verifies real progress (GitHub diffs, CAS-checked math) and pays out social-media time; a native Android guard enforces it | Expo, Kotlin, Cloudflare Workers, Hono, D1 |
+| [Password Manager](https://github.com/BahirYasrebSeemab/PasswordManager) | Zero-knowledge: everything is encrypted on the device, the server only stores ciphertext; mobile app, Firefox extension and API | FastAPI, PostgreSQL, Expo, WebExtensions |
+| [UnGhosted](https://github.com/BahirYasrebSeemab/unghosted) | Catches AI-assisted cheating in live technical interviews; candidate and interviewer desktop apps with a WebRTC call (team of 3) | Electron, React, Go, WebRTC |
+| [SAR Change Watch](https://github.com/BahirYasrebSeemab/sars-frontend) | NASA Space Apps 2026: shows what a flood or fire changed on the ground from NISAR radar ([backend](https://github.com/BahirYasrebSeemab/sars-backend)) | Python, FastAPI, React, Leaflet |
+| [Stillgate](https://github.com/BahirYasrebSeemab/Stillgate-dev) | Lockdown software for the visitor PCs at American Space Dushanbe (volunteer) | TypeScript, Electron, Windows service |
+| [Spotlight](https://github.com/BahirYasrebSeemab/Spotlight) | Social closet app: catalogue what you own, post memories, follow friends and brands | Expo, Supabase |
+
+## Contact
+
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.yasreb._) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/bahir-yasreb-seemab) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/yasreb_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bahiryasreb@gmail.com)
 
-# 💻 Tech Stack:
+## Tech stack
 
 [![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)](https://github.com/BahirYasrebSeemab)
 [![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)](https://github.com/BahirYasrebSeemab)
@@ -30,9 +49,10 @@
 [![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://github.com/BahirYasrebSeemab)
 [![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://github.com/BahirYasrebSeemab)
 [![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)](https://github.com/BahirYasrebSeemab)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-[![](https://visitcount.itsvg.in/api?id=BahirYasrebSeemab&icon=2&color=1)](https://visitcount.itsvg.in)
+[![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://github.com/BahirYasrebSeemab)
+[![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/BahirYasrebSeemab)
+[![FastAPI](https://img.shields.io/badge/FastAPI-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)](https://github.com/BahirYasrebSeemab)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)](https://github.com/BahirYasrebSeemab)
+[![Electron](https://img.shields.io/badge/Electron-%2347848F.svg?style=for-the-badge&logo=electron&logoColor=white)](https://github.com/BahirYasrebSeemab)
+[![Three.js](https://img.shields.io/badge/Three.js-%23000000.svg?style=for-the-badge&logo=threedotjs&logoColor=white)](https://github.com/BahirYasrebSeemab)
+[![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://github.com/BahirYasrebSeemab)
