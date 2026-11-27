@@ -1,6 +1,6 @@
 # Hi, I'm Bahir 👋
 
-Full-stack and mobile developer in Dushanbe, Tajikistan. I build complete products end to end:
+Full-stack and mobile developer. I build complete products end to end:
 Expo / React Native apps with native Kotlin modules, TypeScript APIs on Cloudflare Workers and Node,
 Python / FastAPI services, Go and PostgreSQL. NASA Space Apps Global Nominee (2024), Django Girls
 mentor, and open to remote work in any time zone.
