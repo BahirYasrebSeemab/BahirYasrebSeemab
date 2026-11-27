@@ -5,6 +5,8 @@ Expo / React Native apps with native Kotlin modules, TypeScript APIs on Cloudfla
 Python / FastAPI services, Go and PostgreSQL. NASA Space Apps Global Nominee (2024), Django Girls
 mentor, and open to remote work in any time zone.
 
+**🏡 Portfolio:** [dream-portfolio-olive.vercel.app](https://dream-portfolio-olive.vercel.app), a 3D cabin you can walk into.
+
 ## Projects
 
 | Project | What it is | Stack |
@@ -47,7 +49,7 @@ mentor, and open to remote work in any time zone.
 [![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)](https://github.com/BahirYasrebSeemab)
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/BahirYasrebSeemab)
 [![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://github.com/BahirYasrebSeemab)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://github.com/BahirYasrebSeemab)
+[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139)](https://dream-portfolio-olive.vercel.app)
 [![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)](https://github.com/BahirYasrebSeemab)
 [![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)](https://github.com/BahirYasrebSeemab)
 [![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)](https://github.com/BahirYasrebSeemab)
